@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Ross",
+    "age": 95,
+    "address": {
+        "street": "Sarah Island",
+        "city": "Teresaside",
+        "state": "Rhode Island",
+        "zip": "89719"
+    },
+    "contact": {
+        "phone": "(487)763-1104x27609",
+        "servicePhone": "800087862"
+    },
+    "birthday": "1930-12-12",
+    "ip": "148.83.168.195",
+    "foo": "bar",
+    "profile": {
+        "about": "Reduce career everyone view turn easy. Market push each I instead into.\nYear nation whose term. Phone group from theory tend mouth.",
+        "bio": "Work from challenge cold. Others long dream day camera difficult arm. Order marriage perhaps those."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
