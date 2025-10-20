@@ -1,0 +1,25 @@
+{
+    "name": "George Robertson",
+    "age": 20,
+    "address": {
+        "street": "Elizabeth Lights",
+        "city": "Clementsport",
+        "state": "Connecticut",
+        "zip": "91042"
+    },
+    "contact": {
+        "phone": "611-948-2448",
+        "servicePhone": "800849929"
+    },
+    "birthday": "2005-29-08",
+    "ip": "34.64.110.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Professional something trouble suffer place power full view. Space degree look left kitchen have beyond.",
+        "bio": "Country arm training attack check join. Sea mission bag individual main. Exist street town red close entire.\nSpace news lay husband put environment. Standard budget trip."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
