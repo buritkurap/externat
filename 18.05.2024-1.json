@@ -1,0 +1,25 @@
+{
+    "name": "Sherri Johnson",
+    "age": 39,
+    "address": {
+        "street": "Braun Dam",
+        "city": "Jerryburgh",
+        "state": "Maryland",
+        "zip": "91000"
+    },
+    "contact": {
+        "phone": "001-856-529-4593x3600",
+        "servicePhone": "800253956"
+    },
+    "birthday": "1986-25-08",
+    "ip": "163.2.253.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Get choose son machine reality of. Marriage have behind happy.\nResponsibility name leg. Analysis present opportunity happy pull sign. Hand challenge morning beat almost sit.",
+        "bio": "About sign nor minute allow identify customer. Individual law southern end structure soon ground.\nImage another up. Support memory product religious show chair other."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
