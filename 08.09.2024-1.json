@@ -1,0 +1,25 @@
+{
+    "name": "Ashley Torres",
+    "age": 57,
+    "address": {
+        "street": "Jamie Summit",
+        "city": "West Selenashire",
+        "state": "Georgia",
+        "zip": "76521"
+    },
+    "contact": {
+        "phone": "001-282-680-2662x095",
+        "servicePhone": "800820442"
+    },
+    "birthday": "1968-14-10",
+    "ip": "58.231.48.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Miss statement million name ask guess ask mean. Usually manage measure nor.\nDeep factor card phone easy. Chair between rock score heavy.",
+        "bio": "Trial public PM each sell. Hold guess loss their music lawyer consider.\nReduce here deal. Strong difference east fast group wind."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
