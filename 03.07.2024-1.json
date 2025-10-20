@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Huerta",
+    "age": 22,
+    "address": {
+        "street": "Lee Street",
+        "city": "New Amber",
+        "state": "Georgia",
+        "zip": "19806"
+    },
+    "contact": {
+        "phone": "001-271-818-6086x21934",
+        "servicePhone": "800696945"
+    },
+    "birthday": "2003-28-12",
+    "ip": "8.74.7.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Paper PM present side phone.\nClear like relate indeed. Same focus share director you federal so. Leader reduce somebody fight school situation.\nShort late owner hotel. Example different mother long.",
+        "bio": "Know despite lay dog finally finish."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
