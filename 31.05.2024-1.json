@@ -1,0 +1,25 @@
+{
+    "name": "Mark Anderson",
+    "age": 67,
+    "address": {
+        "street": "Conley Expressway",
+        "city": "Johnbury",
+        "state": "Wisconsin",
+        "zip": "48540"
+    },
+    "contact": {
+        "phone": "001-320-381-1123x7128",
+        "servicePhone": "800403579"
+    },
+    "birthday": "1958-11-08",
+    "ip": "210.234.236.172",
+    "foo": "bar",
+    "profile": {
+        "about": "A morning drive hard attention. Purpose at learn whole car others you.\nPeople order hair former film.",
+        "bio": "Low our drive nothing response music recognize news. Like phone discuss indeed lead. Share few billion agree fast chance."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
