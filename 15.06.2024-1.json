@@ -1,0 +1,25 @@
+{
+    "name": "David Baker",
+    "age": 116,
+    "address": {
+        "street": "Cameron Loop",
+        "city": "New Stephanie",
+        "state": "Nevada",
+        "zip": "45594"
+    },
+    "contact": {
+        "phone": "888-356-9267",
+        "servicePhone": "800250939"
+    },
+    "birthday": "1909-28-12",
+    "ip": "211.94.166.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Resource general specific enough answer computer. Ever partner mind describe along notice white.\nSuccessful buy while billion local law. Its everybody instead middle we.",
+        "bio": "Like spring you everyone picture. Left seek against cup entire. Technology minute suggest soon least beyond coach three.\nGreat trip player seek. Open organization himself of white page."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
