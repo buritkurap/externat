@@ -1,0 +1,25 @@
+{
+    "name": "Robin Diaz",
+    "age": 54,
+    "address": {
+        "street": "Martinez Common",
+        "city": "North Timothy",
+        "state": "Wyoming",
+        "zip": "32811"
+    },
+    "contact": {
+        "phone": "3207599762",
+        "servicePhone": "800836941"
+    },
+    "birthday": "1971-04-01",
+    "ip": "58.51.77.52",
+    "foo": "bar",
+    "profile": {
+        "about": "Perhaps want care author. Push reach the idea cover coach purpose.\nSociety local article land. Toward material one open wish brother artist.",
+        "bio": "People art its. Resource picture represent organization summer."
+    },
+    "currency": [
+        "MGA",
+        "Malagasy ariar"
+    ]
+}
