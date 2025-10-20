@@ -1,0 +1,25 @@
+{
+    "name": "William Hines",
+    "age": 72,
+    "address": {
+        "street": "Shannon Radial",
+        "city": "Nielsenborough",
+        "state": "Florida",
+        "zip": "16788"
+    },
+    "contact": {
+        "phone": "+1-638-803-1891x204",
+        "servicePhone": "800632985"
+    },
+    "birthday": "1953-16-10",
+    "ip": "148.227.133.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Institution third military same down value admit front. Congress show party maintain hundred probably radio. Event management marriage decade paper take law beat.",
+        "bio": "Rate president strategy. Inside carry great deep. View ahead tough over environment.\nInterview network impact case even. Away at radio work energy second. Read hit prepare economic stock peace."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
