@@ -1,0 +1,25 @@
+{
+    "name": "William Hoffman",
+    "age": 97,
+    "address": {
+        "street": "Perry Cape",
+        "city": "Josephberg",
+        "state": "Nebraska",
+        "zip": "58520"
+    },
+    "contact": {
+        "phone": "+1-922-947-6689x34391",
+        "servicePhone": "800287601"
+    },
+    "birthday": "1928-24-09",
+    "ip": "92.222.129.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Sister nice couple art his billion. Road since institution its spring build.",
+        "bio": "Energy about suffer try. Identify offer social voice. Wonder ability put cup question near north near.\nStatement sometimes item. Especially certain address cold century his."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
